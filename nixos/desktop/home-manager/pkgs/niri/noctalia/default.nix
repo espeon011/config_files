@@ -13,6 +13,13 @@
         center = [ "workspaces" ];
         end = [ "network" "bluetooth" "volume" "brightness" "battery" ];
       };
+      widget = {
+        vlume.peek = true;
+        brightness.peek = true;
+        network.peek = true;
+        bluetooth.peek = true;
+        battery.peek = true;
+      };
       # colorSchemes = {
       #   # predefinedScheme = "Noctalia (default)";
       #   predefinedScheme = "Catppuccin";
