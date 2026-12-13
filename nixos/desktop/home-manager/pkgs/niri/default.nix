@@ -10,10 +10,6 @@
     pkgs.pavucontrol
     pkgs.font-awesome
     pkgs.networkmanagerapplet
-    # pkgs.fuzzel
-    # pkgs.swaylock
-    pkgs.thunar
-    pkgs.tumbler
     pkgs.libnotify # for notify-send
   ];
 

@@ -1,4 +1,4 @@
-{ ... }: {
+{ pkgs, ... }: {
   programs.noctalia = {
     enable = true;
     settings = {
@@ -14,7 +14,7 @@
         end = [ "network" "bluetooth" "volume" "brightness" "battery" ];
       };
       widget = {
-        vlume.peek = true;
+        volume.peek = true;
         brightness.peek = true;
         network.peek = true;
         bluetooth.peek = true;
@@ -37,4 +37,9 @@
       };
     };
   };
+
+  home.packages = [
+    pkgs.luciole
+  ];
+  gtk.enable = true;
 }

@@ -63,12 +63,10 @@
     pkgs.zotero
     pkgs.slack
     pkgs.obs-studio
-    pkgs.luciole
 
     # お試し
     pkgs.kdePackages.dolphin
     pkgs.mprocs
     pkgs.acpi # バッテリー情報確認
-    # pkgs.noisetorch # 起動しない
   ];
 }
