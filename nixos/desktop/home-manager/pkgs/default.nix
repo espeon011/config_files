@@ -48,7 +48,7 @@
     pkgs.yazi
     pkgs.bottom
     pkgs.procs
-    pkgs.nvtopPackages.intel
+    pkgs.nvtop
     pkgs.hexyl
     pkgs.heh
     pkgs.csvlens
@@ -63,6 +63,7 @@
     pkgs.zotero
     pkgs.slack
     pkgs.obs-studio
+    pkgs.luciole
 
     # お試し
     pkgs.kdePackages.dolphin
