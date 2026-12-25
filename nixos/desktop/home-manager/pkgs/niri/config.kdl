@@ -2,7 +2,7 @@
 
 spawn-at-startup "fcitx5"
 // spawn-at-startup "eww" "open" "bar"
-spawn-at-startup "awww-daemon"
+// spawn-at-startup "awww-daemon"
 // spawn-at-startup "nm-applet --indicator"
 
 input {
@@ -34,7 +34,7 @@ input {
 screenshot-path "~/Pictures/Screenshots/Screenshot from %Y-%m-%d %H-%M-%S.png"
 
 window-rule {
-  match app-id="dev.noctalia.Noctalia.Settings"
+  match app-id="^dev\\.noctalia\\.Noctalia$"
   open-floating true
   default-column-width { fixed 1080; }
   default-window-height { fixed 920; }

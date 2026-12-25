@@ -35,6 +35,24 @@
       weather = {
         enabled = true;
       };
+      shell.polkit_agent = true;
+      idle.behavior = {
+        lock = {
+          enabled = true;
+          timeout = 600;
+          action = "lock";
+        };
+        screen-off = {
+          enabled = true;
+          timeout = 900;
+          action = "screen_off";
+        };
+        suspend = {
+          enabled = true;
+          timeout = 1200;
+          action = "lock_and_suspend";
+        };
+      };
     };
   };
 

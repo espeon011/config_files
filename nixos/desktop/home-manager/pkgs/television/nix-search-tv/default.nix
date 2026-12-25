@@ -1,4 +1,4 @@
-{ ... }: {
+{ lib, ... }: {
   programs.nix-search-tv = {
     enable = true;
     settings = {
@@ -6,5 +6,5 @@
     };
   };
 
-  xdg.configFile."television/cable/nixpkgs.toml".source = ./nixpkgs.toml;
+  programs.television.channels.nix-search-tv.metadata.name = lib.mkForce "nix";
 }

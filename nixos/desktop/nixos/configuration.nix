@@ -94,7 +94,6 @@
   # Enable the OpenSSH daemon.
   services.openssh = {
     enable = true;
-    openFirewall = false;
     settings.PasswordAuthentication = false;
     settings.KbdInteractiveAuthentication = false;
 };
