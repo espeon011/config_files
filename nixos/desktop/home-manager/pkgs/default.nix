@@ -40,6 +40,7 @@
     pkgs.nil
     pkgs.nixpkgs-fmt
     pkgs.bat
+    pkgs.leaf-markdown-viewer
     pkgs.diffnav
     pkgs.tailspin
     pkgs.ripgrep
