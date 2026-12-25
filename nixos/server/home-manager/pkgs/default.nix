@@ -43,6 +43,7 @@
     pkgs.nurl
     pkgs.alejandra
     pkgs.bat
+    pkgs.leaf-markdown-viewer
     pkgs.diffnav
     pkgs.tailspin
     pkgs.ripgrep
@@ -50,7 +51,7 @@
     pkgs.bottom
     pkgs.procs
     pkgs.amdgpu_top
-    pkgs.nvtopPackages.amd
+    pkgs.nvtop
     pkgs.hexyl
     pkgs.heh
     pkgs.csvlens

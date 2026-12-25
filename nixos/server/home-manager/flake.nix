@@ -9,7 +9,8 @@
       inputs.nixpkgs.follows = "nixpkgs";
     };
     flyline = {
-      url = "github:HalFrgrd/flyline?ref=refs/tags/v1.9.0";
+      # url = "github:HalFrgrd/flyline?ref=refs/tags/v1.11.0";
+      url = "github:HalFrgrd/flyline?ref=pull/974/head"; # vim mode お試し
       inputs.nixpkgs.follows = "nixpkgs";
     };
   };
