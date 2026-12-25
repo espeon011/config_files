@@ -69,7 +69,7 @@
           check.command = "clippy";
         };
         tinymist.config = {
-          formatterMode = "typestyle";
+          formatterMode = "typstyle";
           lint.enabled = true;
           # exportPdf = "onType";
           # typstExtraArgs = ["main.typ"];
