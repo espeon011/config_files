@@ -10,6 +10,7 @@
     ./hardware-configuration.nix # Include the results of the hardware scan.
     ./host.nix
     ./user.nix
+    ./network.nix
     ./docker.nix
     ./font.nix
     ./i18n.nix
@@ -30,9 +31,6 @@
   # Configure network proxy if necessary
   # networking.proxy.default = "http://user:password@proxy:port/";
   # networking.proxy.noProxy = "127.0.0.1,localhost,internal.domain";
-
-  # Enable networking
-  networking.networkmanager.enable = true;
 
   # Configure keymap in X11
   services.xserver.xkb = {
