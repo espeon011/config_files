@@ -6,7 +6,8 @@
       status = {
         disabled = false;
         pipestatus = true;
-        pipestatus_format = "\[$pipestatus\] => [$symbol$common_meaning$signal_name$maybe_int]($style) "; # デフォルトの最後に空白を入れただけ
+        # pipestatus_format = "\[$pipestatus\] => [$symbol$common_meaning$signal_name$maybe_int]($style) "; # デフォルトの最後に空白を入れただけ
+        pipestatus_format = "\\[$pipestatus\\] => [$symbol$common_meaning$signal_name$maybe_int]($style) "; # デフォルトの最後に空白を入れただけ
         symbol = "×";
       };
 

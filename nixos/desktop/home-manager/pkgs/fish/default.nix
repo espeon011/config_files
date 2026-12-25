@@ -1,19 +1,10 @@
-{ pkgs, ... }:
-let
-  theme =
-    if builtins.pathExists ./catppuccin.nix
-    then "Catppuccin Mocha"
-    else "fish default";
-in
-{
-  imports = [ ./catppuccin.nix ];
-
+{ pkgs, ... }: {
   programs.fish = {
     enable = true;
     shellInit = "set -x SHELL $(which fish)";
     interactiveShellInit = "
       fish_vi_key_bindings
-      yes | fish_config theme save '${theme}'
+      fish_config theme choose catppuccin-mocha --color-theme=dark
     ";
 
     plugins = [

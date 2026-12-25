@@ -55,6 +55,9 @@
     # jack.enable = true;
   };
 
+  # Bluetooth
+  hardware.bluetooth.enable = true;
+
   # Battery profile
   services.upower.enable = true;
 
@@ -89,7 +92,12 @@
   # List services that you want to enable:
 
   # Enable the OpenSSH daemon.
-  services.openssh.enable = true;
+  services.openssh = {
+    enable = true;
+    openFirewall = false;
+    settings.PasswordAuthentication = false;
+    settings.KbdInteractiveAuthentication = false;
+};
 
   services.bootvine.enable = true;
 
@@ -111,7 +119,7 @@
     settings = {
       experimental-features = [ "nix-command" "flakes" ];
       auto-optimise-store = true;
-      trusted-users = [ "root" "psiana011" ];
+      trusted-users = [ "root" ];
     };
     gc = {
       automatic = true;
