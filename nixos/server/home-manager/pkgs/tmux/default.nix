@@ -54,7 +54,7 @@ in {
       bind -T copy-mode-vi v   send-keys -X begin-selection
       bind -T copy-mode-vi V   send-keys -X select-line
       bind -T copy-mode-vi C-v send-keys -X rectangle-toggle \; send-keys -X begin-selection
-      bind -T copy-mode-vi y   send-keys -X copy-pipe-and-cancel "pbcopy"
+      bind -T copy-mode-vi y   send-keys -X copy-selection-and-cancel
 
       set -g @catppuccin_flavor "mocha" # latte, frappe, macchiato or mocha
       set -g @catppuccin_window_status_style "basic"

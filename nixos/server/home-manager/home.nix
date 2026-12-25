@@ -15,6 +15,12 @@
   # release notes.
   home.stateVersion = "26.11"; # Please read the comment before changing.
 
+  nix.gc = {
+    automatic = true;
+    dates = "weekly";
+    options = "--delete-older-than 14d";
+  };
+
   # You can also manage environment variables but you will have to manually
   # source
   #
