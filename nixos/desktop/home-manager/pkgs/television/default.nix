@@ -18,6 +18,7 @@ in
 
   xdg.configFile."television/config.toml".source = "${television-src}/.config/config.toml";
   xdg.configFile."television/cable/fish-history.toml".source = "${television-src}/cable/unix/fish-history.toml";
+  xdg.configFile."television/cable/fish-alias.toml".source = ./fish-alias.toml;
 
   imports = [
     ./nix-search-tv
