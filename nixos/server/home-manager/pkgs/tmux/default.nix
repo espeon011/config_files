@@ -1,11 +1,4 @@
 {pkgs, ...}: let
-  tmux-catppuccin = pkgs.fetchFromGitHub {
-    owner = "catppuccin";
-    repo = "tmux";
-    rev = "ba9bd88c98c81f25060f051ed983e40f82fdd3ba";
-    hash = "sha256-HegD89d0HUJ7dHKWPkiJCIApPY/yqgYusn7e1LDYS6c=";
-  };
-
   pwd-command = pkgs.writeShellScriptBin "pwd-command" ''
     # pwd-command <current directory>
     cd "$1"
@@ -81,7 +74,7 @@ in {
       set -g @catppuccin_pane_border_style "fg=#{E:@thm_surface_1}" # デフォルトだと明るすぎる
       set -g pane-border-format " #{pane_index}: #(${pwd-command}/bin/pwd-command \"#{pane_current_path}\")#(${git-branch-command}/bin/git-branch-command \"#{pane_current_path}\") "
 
-      run ${tmux-catppuccin}/catppuccin.tmux
+      run ${pkgs.tmuxPlugins.catppuccin}/share/tmux-plugins/catppuccin/catppuccin.tmux
     '';
   };
 }

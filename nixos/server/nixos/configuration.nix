@@ -67,12 +67,10 @@
     #  wget
 
     clinfo # for GPU
-    virtualgl # for GPU
     vulkan-tools # for GPU
     # rocmPackages.rocm-smi
 
     firefox
-    # turbovnc
   ];
 
   # Default system editor

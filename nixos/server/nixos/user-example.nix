@@ -4,7 +4,7 @@
     exampleuser = {
       isNormalUser = true;
       description = "exampleuser";
-      extraGroups = ["wheel" "video" "render" "vglusers"];
+      extraGroups = ["wheel" "video" "render"];
       # packages = with pkgs; [];
     };
   };
