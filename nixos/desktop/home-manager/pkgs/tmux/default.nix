@@ -25,8 +25,8 @@
 
       bind-key -T copy-mode-vi v                send-keys -X begin-selection
       bind-key -T copy-mode-vi V                send-keys -X select-line
-      bind-key -T copy-mode-vi C-v      send-keys -X rectangle-toggle \; send-keys -X begin-selection
-      bind-key -T copy-mode-vi y                send-keys -X copy-pipe-and-cancel "wl-copy"
+      bind-key -T copy-mode-vi C-v              send-keys -X rectangle-toggle \; send-keys -X begin-selection
+      bind-key -T copy-mode-vi y                send-keys -X copy-selection-and-cancel
 
       set-option -g status-bg "colour238"
       set-option -g status-fg "colour255"

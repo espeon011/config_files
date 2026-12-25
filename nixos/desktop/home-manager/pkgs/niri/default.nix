@@ -4,7 +4,6 @@
   ];
 
   home.packages = [
-    pkgs.niri
     pkgs.wl-clipboard
     # pkgs.awww
     pkgs.pavucontrol

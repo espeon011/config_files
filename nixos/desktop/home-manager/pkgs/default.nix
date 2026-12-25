@@ -46,7 +46,6 @@
     pkgs.ripgrep
     pkgs.fd
     pkgs.serie
-    pkgs.yazi
     pkgs.bottom
     pkgs.procs
     pkgs.nvtop
