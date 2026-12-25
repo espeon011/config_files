@@ -8,7 +8,7 @@
     trustedInterfaces = ["tailscale0"];
     # Allow the Tailscale UDP port through the firewall
     allowedUDPPorts = [config.services.tailscale.port];
-    allowedTCPPorts = [8000 5901 5902];
+    allowedTCPPorts = [8000];
   };
 
   # 2. Force tailscaled to use nftables (Critical for clean nftables-only systems)

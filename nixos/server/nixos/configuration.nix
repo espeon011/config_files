@@ -34,10 +34,6 @@
   # Enable networking
   networking.networkmanager.enable = true;
 
-  # Enable the X11 windowing system.
-  services.xserver.enable = true;
-  services.xserver.videoDrivers = ["amdgpu"];
-
   # Configure keymap in X11
   services.xserver.xkb = {
     layout = "us";
@@ -56,16 +52,6 @@
   environment.plasma6.excludePackages = with pkgs.kdePackages; [
     discover
   ];
-
-  # programs.xwayland.enable = true;
-  services.xrdp = {
-    enable = true;
-    defaultWindowManager = "startplasma-x11";
-    # defaultWindowManager = "startplasma-wayland"; # 解像度固定になってしまう
-
-    openFirewall = true;
-    audio.enable = true;
-  };
 
   # Enable CUPS to print documents.
   services.printing.enable = true;
