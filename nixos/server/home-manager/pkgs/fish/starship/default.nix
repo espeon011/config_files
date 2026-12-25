@@ -1,9 +1,7 @@
 {pkgs, ...}: let
-  catppuccin-starship = pkgs.fetchFromGitHub {
-    owner = "catppuccin";
-    repo = "starship";
-    rev = "e99ba6b210c0739af2a18094024ca0bdf4bb3225";
-    hash = "sha256-1w0TJdQP5lb9jCrCmhPlSexf0PkAlcz8GBDEsRjPRns=";
+  catppuccin-starship = pkgs.catppuccin.override {
+    themeList = ["starship"];
+    variant = "mocha";
   };
 in {
   programs.starship = {
@@ -13,24 +11,10 @@ in {
     settings = {
       palette = "catppuccin_mocha";
 
-      palettes = {
-        catppuccin_frappe =
-          (builtins.fromTOML (builtins.readFile "${catppuccin-starship}/themes/frappe.toml"))
-          .palettes
-          .catppuccin_frappe;
-        catppuccin_latte =
-          (builtins.fromTOML (builtins.readFile "${catppuccin-starship}/themes/latte.toml"))
-          .palettes
-          .catppuccin_latte;
-        catppuccin_macchiato =
-          (builtins.fromTOML (builtins.readFile "${catppuccin-starship}/themes/macchiato.toml"))
-          .palettes
-          .catppuccin_macchiato;
-        catppuccin_mocha =
-          (builtins.fromTOML (builtins.readFile "${catppuccin-starship}/themes/mocha.toml"))
-          .palettes
-          .catppuccin_mocha;
-      };
+      palettes.catppuccin_mocha =
+        (builtins.fromTOML (builtins.readFile "${catppuccin-starship}/starship/mocha.toml"))
+        .palettes
+        .catppuccin_mocha;
 
       status = {
         disabled = false;

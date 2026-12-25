@@ -6,6 +6,7 @@
       description = "exampleuser";
       extraGroups = ["wheel" "video" "render"];
       # packages = with pkgs; [];
+      linger = true;
     };
   };
 }

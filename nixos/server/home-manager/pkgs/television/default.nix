@@ -25,6 +25,9 @@ in {
   xdg.configFile."television/cable/fish-history.toml" = lib.mkIf config.programs.fish.enable {
     source = "${television-src}/cable/unix/fish-history.toml";
   };
+  xdg.configFile."television/cable/fish-alias.toml" = lib.mkIf config.programs.fish.enable {
+    source = ./fish-alias.toml;
+  };
 
   imports = [
     ./nix-search-tv
