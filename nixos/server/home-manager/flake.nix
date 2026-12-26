@@ -13,6 +13,10 @@
       url = "github:HalFrgrd/flyline?ref=pull/974/head"; # vim mode お試し
       inputs.nixpkgs.follows = "nixpkgs";
     };
+    mitos = {
+      url = "github:mitos-editor/mitos";
+      inputs.nixpkgs.follows = "nixpkgs";
+    };
   };
 
   outputs = inputs: let

@@ -4,9 +4,10 @@
     ./eza
     ./jaq
     ./git
-    # ./fish
-    ./bash
+    ./fish
+    # ./bash
     ./helix
+    ./mitos
     ./tmux
     ./zellij
     ./wezterm

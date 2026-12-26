@@ -28,16 +28,36 @@
         ]
       },
       "locked": {
-        "lastModified": 1798081427,
-        "narHash": "sha256-jG8yArUAT/y+3AZhlIkb5jQvKiLwk5zS7Osvq5U5FvY=",
+        "lastModified": 1798249372,
+        "narHash": "sha256-yM6W4sQ/zq3zhPxuGWHf+3YWEmdH2kLDiOzrBLToFt4=",
         "owner": "nix-community",
         "repo": "home-manager",
-        "rev": "46141248e1f027240150fe3c140c25ec66523efa",
+        "rev": "b6cc56a63aff4bbf35f9b147820d3ff55a4acdce",
         "type": "github"
       },
       "original": {
         "owner": "nix-community",
         "repo": "home-manager",
+        "type": "github"
+      }
+    },
+    "mitos": {
+      "inputs": {
+        "nixpkgs": [
+          "nixpkgs"
+        ]
+      },
+      "locked": {
+        "lastModified": 1798239162,
+        "narHash": "sha256-8SgWBXjuZX2StJKrTVO73N3ieyvJWz/0RSbaYsX3EVg=",
+        "owner": "mitos-editor",
+        "repo": "mitos",
+        "rev": "a9f5b55e70b119b5cab50f220782c2f19cb49d3f",
+        "type": "github"
+      },
+      "original": {
+        "owner": "mitos-editor",
+        "repo": "mitos",
         "type": "github"
       }
     },
@@ -61,6 +81,7 @@
       "inputs": {
         "flyline": "flyline",
         "home-manager": "home-manager",
+        "mitos": "mitos",
         "nixpkgs": "nixpkgs"
       }
     }
