@@ -57,6 +57,7 @@
       },
       "original": {
         "owner": "mitos-editor",
+        "ref": "main",
         "repo": "mitos",
         "type": "github"
       }

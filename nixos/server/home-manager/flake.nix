@@ -14,7 +14,7 @@
       inputs.nixpkgs.follows = "nixpkgs";
     };
     mitos = {
-      url = "github:mitos-editor/mitos";
+      url = "github:mitos-editor/mitos/main";
       inputs.nixpkgs.follows = "nixpkgs";
     };
   };
